@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: RingMySeal
+## IconTexture: Interface\AddOns\RingMySeal\icon
+## Notes: Never let your seal expire!
+## Author: Kerith Mazagris
+## Version: 2.0
+RingMySeal.lua
