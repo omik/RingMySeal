@@ -2,6 +2,6 @@
 ## Title: RingMySeal
 ## IconTexture: Interface\AddOns\RingMySeal\icon
 ## Notes: Never let your seal expire!
-## Author: Kerith Mazagris
+## Author: omik
 ## Version: 2.0
 RingMySeal.lua
