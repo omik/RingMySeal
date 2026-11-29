@@ -1,6 +1,6 @@
 # RingMySeal
 
-![Logo de RingMySeal](icon.png)
+![Logo de RingMySeal](logo.png)
 
 Addon ultraligero para paladines de *World of Warcraft Forever* que emite un aviso sonoro cuando el Sello activo está a punto de agotarse (5 segundos restantes).
 
