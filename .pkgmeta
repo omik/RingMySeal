@@ -1,1 +1,4 @@
 package-as: RingMySeal
+
+move-folders:
+  RingMySeal/RingMySeal: RingMySeal
